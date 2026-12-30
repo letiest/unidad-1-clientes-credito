@@ -20,10 +20,9 @@ unidad-1-clientes-credito/
 ## Cómo ejecutar el formulario
 
 1. Abre `formulario/index.html` directamente en cualquier navegador moderno (no requiere servidor ni dependencias externas).
-2. Completa los campos obligatorios y presiona **Validar y guardar**.
-3. El sistema valida los formatos, almacena el registro en `localStorage` y genera el JSON estructurado listo para enviar al backend o BD.
+2. Completa los campos obligatorios y presiona **Validar y guardar**. El sistema valida los formatos, almacena el registro en `localStorage` y genera el JSON estructurado listo para enviar al backend o BD.
 
 ## Base de Datos
 
 1. Ejecuta `base-datos/schema.sql` en tu motor SQL (compatible con PostgreSQL).
-2. Ejecuta `base-datos/seed.sql` para cargar los catálogos y registros de ejemplo. 
+2. Ejecuta `base-datos/seed.sql` para cargar los catálogos y registros de ejemplo.
