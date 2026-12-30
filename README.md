@@ -26,4 +26,4 @@ unidad-1-clientes-credito/
 ## Base de Datos
 
 1. Ejecuta `base-datos/schema.sql` en tu motor SQL (compatible con PostgreSQL).
-2. Ejecuta `base-datos/seed.sql` para cargar los catálogos y registros de ejemplo.
+2. Ejecuta `base-datos/seed.sql` para cargar los catálogos y registros de ejemplo. 
